@@ -1,0 +1,54 @@
+.post-task-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f0f2f5;
+    min-height: calc(100vh - 80px); /* subtract navbar height */
+  }
+  
+  .post-task-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .post-task-box h2 {
+    margin-bottom: 30px;
+    color: #1e1e2f;
+  }
+  
+  .post-task-box input,
+  .post-task-box textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    resize: vertical;
+  }
+  
+  .post-task-box textarea {
+    min-height: 120px;
+  }
+  
+  .post-task-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00d084;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .post-task-box button:hover {
+    background-color: #00b373;
+  }
